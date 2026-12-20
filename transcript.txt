@@ -1,0 +1,11 @@
+$ python run.py 
+drift TabPFN flagged risk / unnecessary / missed risk (74, 3, 61)
+drift rule flagged risk / unnecessary / missed risk (63, 0, 72)
+mixed TabPFN flagged risk / unnecessary / missed risk (82, 0, 102)
+mixed rule flagged risk / unnecessary / missed risk (78, 0, 106)
+
+$ python run.py --lanes 30
+drift TabPFN flagged risk / unnecessary / missed risk (130, 6, 5)
+drift rule flagged risk / unnecessary / missed risk (99, 0, 36)
+mixed TabPFN flagged risk / unnecessary / missed risk (178, 0, 6)
+mixed rule flagged risk / unnecessary / missed risk (171, 0, 13)
