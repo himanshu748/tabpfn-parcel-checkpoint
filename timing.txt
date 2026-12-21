@@ -1,0 +1,10 @@
+creep TabPFN {'on_or_after': 0, 'premature': 1, 'missed': 7, 'healthy_alarm': 12}
+creep rule {'on_or_after': 7, 'premature': 0, 'missed': 1, 'healthy_alarm': 0}
+creep 2 lanes, exposed / unnecessary / missed {'rotation': (9, 7, 39), 'TabPFN': (11, 5, 37), 'rule': (11, 0, 37)}
+creep 4 lanes, exposed / unnecessary / missed {'rotation': (20, 12, 28), 'TabPFN': (20, 12, 28), 'rule': (20, 0, 28)}
+creep 8 lanes, exposed / unnecessary / missed {'rotation': (40, 24, 8), 'TabPFN': (39, 25, 9), 'rule': (28, 0, 20)}
+mixed TabPFN {'on_or_after': 3, 'premature': 1, 'missed': 4, 'healthy_alarm': 16}
+mixed rule {'on_or_after': 7, 'premature': 0, 'missed': 1, 'healthy_alarm': 1}
+mixed 2 lanes, exposed / unnecessary / missed {'rotation': (10, 6, 41), 'TabPFN': (10, 6, 41), 'rule': (14, 0, 37)}
+mixed 4 lanes, exposed / unnecessary / missed {'rotation': (21, 11, 30), 'TabPFN': (20, 12, 31), 'rule': (25, 0, 26)}
+mixed 8 lanes, exposed / unnecessary / missed {'rotation': (38, 26, 13), 'TabPFN': (42, 22, 9), 'rule': (35, 0, 16)}
